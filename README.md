@@ -2,6 +2,12 @@
 
 A responsive browser-based typing practice app built with HTML, CSS, and vanilla JavaScript.
 
+## Languages
+
+- **HTML** – page structure (`index.html`)
+- **CSS** – styling and responsive layout (`style.css`)
+- **JavaScript** – typing test logic and interactions (`script.js`)
+
 ## Features
 
 - Easy, medium, and hard difficulty levels
