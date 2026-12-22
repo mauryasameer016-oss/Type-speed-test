@@ -73,7 +73,7 @@ Type-speed-test/
 3. Open `index.html` in a modern web browser.
 4. Select a difficulty level and time limit, then start typing.
 
-No installation or build tools are required. Google Fonts are loaded from the internet.
+No installation or build tools are required. Google Fonts are loaded from the internet..
 
 ## Learning Outcomes
 
