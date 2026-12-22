@@ -3,6 +3,7 @@
 </div>
 
 # Typing Speed Test
+https://typing-speed-test-chi-lovat.vercel.app/
 
 A responsive, browser-based typing practice application developed as an **End-Semester Project** for the **Web Development** subject at **Bosscoder School of Technology**.
 
