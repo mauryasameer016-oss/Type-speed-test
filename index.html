@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Typing Speed Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">⌨️ Typing Speed Test</span>
+    <div class="topbar-actions">
+      <button id="soundToggle" class="icon-btn" title="Toggle sound effects" aria-label="Toggle sound">🔊</button>
+      <button id="themeToggle" class="icon-btn" title="Switch dark / light theme" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+  <main class="container">
+    <section id="welcome" class="card screen active">
+      <h1>Typing Speed Test</h1>
+      <p class="lead">Test and improve your typing speed and accuracy. Type the displayed passage before the timer runs out and see your Words Per Minute (WPM) instantly.</p>
+      <h2>How to play</h2>
+      <ol class="instructions">
+        <li>Choose a <strong>difficulty level</strong> and a <strong>time limit</strong>.</li>
+        <li>Click <strong>Start Test</strong> – a random passage appears.</li>
+        <li>Start typing the passage exactly as shown. The timer begins with your first key.</li>
+        <li>Green = correct, red = mistake. You can use Backspace to fix errors.</li>
+        <li>When the time is up (or you finish the passage) your results are shown.</li>
+      </ol>
+      <div class="options">
+        <label>Difficulty
+          <select id="difficulty">
+            <option value="easy">Easy – short &amp; simple</option>
+            <option value="medium" selected>Medium – longer sentences</option>
+            <option value="hard">Hard – punctuation &amp; complex words</option>
+          </select>
+        </label>
+        <label>Time
+          <select id="duration">
+            <option value="30">30 seconds</option>
+            <option value="60" selected>60 seconds</option>
+            <option value="120">120 seconds</option>
+          </select>
+        </label>
+      </div>
+      <p class="target">🎯 Sample target: <strong>40 WPM</strong></p>
+      <button id="startBtn" class="btn primary big">Start Test</button>
+    </section>
+    <section id="test" class="card screen">
+      <h2 class="test-title">Practice your typing</h2>
+      <p class="hint">Click start to have a quote displayed. Type the quote as fast as you can!</p>
+      <div class="dashboard" aria-live="off">
+        <div class="stat"><span id="liveWpm" class="num">0</span><span class="lbl">WPM</span></div>
+        <div class="stat"><span id="liveAcc" class="num">100%</span><span class="lbl">Accuracy</span></div>
+        <div class="stat"><span id="liveTime" class="num">60s</span><span class="lbl">Time Remaining</span></div>
+        <div class="stat"><span id="liveMistakes" class="num">0</span><span class="lbl">Mistakes</span></div>
+        <div class="stat"><span id="liveChars" class="num">0</span><span class="lbl">Characters Typed</span></div>
+      </div>
+      <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+      <div id="passage" class="passage" aria-label="Passage to type"></div>
+      <textarea id="typingInput" class="typing-input" rows="5" placeholder="Start typing here…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+      <div class="btn-row">
+        <button id="restartLive" class="btn secondary">↻ Restart</button>
+        <button id="quitBtn" class="btn ghost">Home</button>
+      </div>
+    </section>
+    <section id="result" class="card screen">
+      <h2 class="result-title">Typing Test Completed!</h2>
+      <div id="finalWpm" class="final-wpm">0 WPM</div>
+      <div class="muted center">Final Typing Speed</div>
+      <div id="recordMsg" class="record hidden">🏆 New personal record!</div>
+      <dl class="result-list">
+        <div><dt>Accuracy</dt><dd id="resAcc">0%</dd></div>
+        <div><dt>Total Characters Typed</dt><dd id="resTotal">0</dd></div>
+        <div><dt>Correct Characters</dt><dd id="resCorrect">0</dd></div>
+        <div><dt>Incorrect Characters</dt><dd id="resWrong">0</dd></div>
+        <div><dt>Time Taken</dt><dd id="resTime">0 seconds</dd></div>
+        <div><dt>Best WPM (this session)</dt><dd id="resBest">0</dd></div>
+      </dl>
+      <div id="perfMsg" class="badge">Great Job!</div>
+      <div class="btn-row center-row">
+        <button id="tryAgainBtn" class="btn primary">Try Again</button>
+        <button id="changeLevelBtn" class="btn secondary">Change Level / Time</button>
+      </div>
+      <div id="historyWrap" class="history hidden">
+        <h3>Session history</h3>
+        <table>
+          <thead><tr><th>#</th><th>Level</th><th>Time</th><th>WPM</th><th>Accuracy</th></tr></thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Built with HTML, CSS &amp; JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
