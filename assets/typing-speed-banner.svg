@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Typing Speed Test</title>
+<desc id="desc">Typing Speed Test project built with HTML5, CSS3 and JavaScript at Bosscoder School of Technology.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b3d"/><stop offset="1" stop-color="#263f79"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#64e6ce"/><stop offset="1" stop-color="#72a7ff"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".22"/></filter>
+</defs>
+<rect width="1200" height="420" rx="28" fill="url(#bg)"/><rect width="1200" height="420" rx="28" fill="url(#grid)"/>
+<circle cx="1080" cy="50" r="170" fill="#6e9cff" opacity=".09"/><circle cx="1030" cy="390" r="210" fill="#5de2c8" opacity=".07"/>
+<g transform="translate(72 72)">
+  <rect width="70" height="6" rx="3" fill="url(#accent)"/>
+  <text x="0" y="88" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-1.8">Typing Speed Test</text>
+  <text x="2" y="137" fill="#c8d6f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">Measure your speed. Improve your accuracy.</text>
+  <g transform="translate(0 184)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="650">
+    <rect width="116" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".2"/><text x="58" y="25" fill="#eaf2ff" text-anchor="middle">HTML5</text>
+    <rect x="130" width="100" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".2"/><text x="180" y="25" fill="#eaf2ff" text-anchor="middle">CSS3</text>
+    <rect x="244" width="150" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".2"/><text x="319" y="25" fill="#eaf2ff" text-anchor="middle">JavaScript</text>
+  </g>
+  <text x="2" y="292" fill="#9fb4da" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Bosscoder School of Technology</text>
+</g>
+<g transform="translate(770 108)" filter="url(#shadow)">
+  <rect width="345" height="210" rx="20" fill="#f7faff"/>
+  <rect x="20" y="20" width="305" height="34" rx="9" fill="#e9effa"/>
+  <g fill="#8da1c4"><circle cx="37" cy="37" r="4"/><circle cx="53" cy="37" r="4"/><circle cx="69" cy="37" r="4"/></g>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17" fill="#52627e">
+    <text x="25" y="91">The quick brown fox</text><text x="25" y="121">jumps over the lazy dog.</text>
+  </g>
+  <rect x="25" y="139" width="4" height="22" rx="2" fill="#3979e8"/>
+  <rect x="25" y="176" width="295" height="10" rx="5" fill="#e7edf7"/><rect x="25" y="176" width="218" height="10" rx="5" fill="url(#accent)"/>
+</g>
+</svg>
