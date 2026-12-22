@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/typing-speed-banner.svg" alt="Typing Speed Test — HTML5, CSS3, JavaScript | Bosscoder School of Technology" width="100%" />
+</div>
+
 # Typing Speed Test
 
 A responsive, browser-based typing practice application developed as an **End-Semester Project** for the **Web Development** subject at **Bosscoder School of Technology**.
@@ -51,6 +55,8 @@ Type-speed-test/
 ├── index.html       # Application structure
 ├── style.css        # Styling and responsive design
 ├── script.js        # Application logic and interactions
+├── assets/
+│   └── typing-speed-banner.svg
 ├── .gitattributes   # GitHub language classification
 └── README.md        # Project documentation
 ```
