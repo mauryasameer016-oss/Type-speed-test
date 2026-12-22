@@ -1,38 +1,87 @@
 # Typing Speed Test
 
-A responsive browser-based typing practice app built with HTML, CSS, and vanilla JavaScript.
+A responsive, browser-based typing practice application developed as an **End-Semester Project** for the **Web Development** subject at **Bosscoder School of Technology**.
 
-## Languages
+The application helps users practise typing, measure their speed and accuracy, and track their performance through a simple interactive interface.
 
-- **HTML** – page structure (`index.html`)
-- **CSS** – styling and responsive layout (`style.css`)
-- **JavaScript** – typing test logic and interactions (`script.js`)
+## Project Information
+
+| Detail | Description |
+|---|---|
+| Project Title | Typing Speed Test |
+| Project Type | End-Semester Team Project |
+| Subject | Web Development |
+| Institution | Bosscoder School of Technology |
+| Technologies | HTML5, CSS3, JavaScript |
+
+## Team Members & Contributions
+
+| Team Member | USN | Responsibility |
+|---|---|---|
+| **Sameer Maurya** | 2392608130 | JavaScript development – typing test logic, timer, calculations, interactions, and results |
+| **Dhruv Singla** | 2392608129 | CSS development – styling, visual design, responsive layout, and themes |
+| **Harshit Kumar** | 2392608139 | HTML development – page structure, content, controls, and semantic markup |
+
+## Project Overview
+
+Typing Speed Test allows users to test and improve their typing skills by entering a displayed passage within a selected time limit. It provides immediate feedback on typing performance and displays a summary when the test is completed.
 
 ## Features
 
-- Easy, medium, and hard difficulty levels
-- 30, 60, and 120 second test durations
-- Live words-per-minute (WPM), accuracy, mistakes, and character stats
-- Light and dark themes with optional sound effects
-- Results summary, personal best, and session history
-- Responsive layout for desktop and mobile
+- **Difficulty levels:** Easy, Medium, and Hard.
+- **Multiple durations:** 30, 60, and 120 seconds.
+- **Live performance tracking:** Words per minute (WPM), accuracy, mistakes, and characters typed.
+- **Instant typing feedback:** Correct and incorrect characters are highlighted while typing.
+- **Theme options:** Light and dark modes.
+- **Sound effects:** Optional typing and test-completion sounds.
+- **Results summary:** Final WPM, accuracy, correct and incorrect characters, and time taken.
+- **Session tracking:** Personal best and session history.
+- **Responsive design:** Supports desktop and mobile screens.
 
-## Run locally
+## Technologies Used
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/mauryasameer016-oss/Type-speed-test.git
-   ```
-2. Open `index.html` in your browser.
+- **HTML5** – structures the application and its interface.
+- **CSS3** – provides the visual styling, responsive layout, and themes.
+- **Vanilla JavaScript** – handles the typing test, timer, live statistics, sound effects, and results.
 
-No build tools or dependencies are required. Google Fonts are loaded online.
-
-## Project structure
+## Project Structure
 
 ```text
 Type-speed-test/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── index.html       # Application structure
+├── style.css        # Styling and responsive design
+├── script.js        # Application logic and interactions
+├── .gitattributes   # GitHub language classification
+└── README.md        # Project documentation
 ```
+
+## How to Run the Project
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mauryasameer016-oss/Type-speed-test.git
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in a modern web browser.
+4. Select a difficulty level and time limit, then start typing.
+
+No installation or build tools are required. Google Fonts are loaded from the internet.
+
+## Learning Outcomes
+
+Through this project, the team practised building a browser-based application and applying core web development concepts, including:
+
+- Structuring web pages with HTML.
+- Styling interfaces and creating responsive layouts with CSS.
+- Using JavaScript for DOM manipulation and event handling.
+- Implementing timers, input validation, and real-time calculations.
+- Collaborating as a team and managing project files with Git and GitHub.
+
+---
+
+**Developed by:** Sameer Maurya, Dhruv Singla, and Harshit Kumar  
+**Institution:** Bosscoder School of Technology  
+**Subject:** Web Development  
+**Project:** End-Semester Project
